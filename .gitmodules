@@ -1,0 +1,12 @@
+[submodule "apps/mata-barata-app"]
+	path = apps/mata-barata-app
+	url = https://github.com/allanbatista/mata-barata-app.git
+	branch = master
+[submodule "apps/melodia-do-sorriso"]
+	path = apps/melodia-do-sorriso
+	url = https://github.com/allanbatista/melodia-do-sorriso.git
+	branch = main
+[submodule "apps/android-app-block-any-call-not-in-contacts"]
+	path = apps/android-app-block-any-call-not-in-contacts
+	url = https://github.com/allanbatista/android-app-block-any-call-not-in-contacts.git
+	branch = master

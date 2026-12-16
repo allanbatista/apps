@@ -7,7 +7,7 @@ Esse projeto é um wrapper de varios outros apps e website para esses apps.
 
 Todos os apps:
 - package name: br.com.allanbatista.{appname}
-- testadores: 
+- grupo de testadores: testadores
 - playstore: allan.souza.batista.1991@gmail.com
 
 # website

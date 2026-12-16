@@ -1,13 +1,20 @@
 Esse projeto é um wrapper de varios outros apps e website para esses apps.
 
-- apps/*
-- website/ -> apps.allanbatista.com.br
+- apps/{appname}
+- website/
 
-# regras
+# apps
 
 Todos os apps:
-- aqui devem ser obrigatoriamente o package br.com.allanbatista.{appname}
-- possuem o mesmo time de testadores
-- estão na conta allan.souza.batista.1991@gmail.com
-- tem uma path dentro de website com o seu hotsite e cada hotsite deve ter suas proprias paginas de politicas. hotsite: {domain}/{appname} e politicas: {domain}/{appname}/{pagina de politica}
+- package name: br.com.allanbatista.{appname}
+- testadores: 
+- playstore: allan.souza.batista.1991@gmail.com
+
+# website
+
+- deploy: cloudflare workers
+- contato: allan@allanbatista.com.br
+- domain:  apps.allanabista.com.br
+- app hotsite: /{appname}
+- app privacy: /{appname}/privacy-policy
 

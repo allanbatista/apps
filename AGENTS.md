@@ -16,5 +16,5 @@ Todos os apps:
 - contato: allan@allanbatista.com.br
 - domain:  apps.allanabista.com.br
 - app hotsite: /{appname}
-- app privacy: /{appname}/privacy-policy
+- app politicas: /{appname}/termos-de-uso e /{appname}/politica-de-privacidade
 

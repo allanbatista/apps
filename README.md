@@ -9,8 +9,7 @@ Diretório centralizador dos aplicativos, com cada app em seu próprio repositó
 | `apps/mata-barata-app` | [mata-barata-app](https://github.com/allanbatista/mata-barata-app) | `master` |
 | `apps/melodia-do-sorriso` | [melodia-do-sorriso](https://github.com/allanbatista/melodia-do-sorriso) | `main` |
 | `apps/android-app-block-any-call-not-in-contacts` | [android-app-block-any-call-not-in-contacts](https://github.com/allanbatista/android-app-block-any-call-not-in-contacts) | `master` |
-
-> `website` ([apps-website](https://github.com/allanbatista/apps-website)) será adicionado como submódulo em `./website` assim que o repositório tiver o primeiro commit.
+| `website` | [apps-website](https://github.com/allanbatista/apps-website) | `main` |
 
 ## Clonar com submódulos
 

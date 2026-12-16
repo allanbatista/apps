@@ -10,3 +10,7 @@
 	path = apps/android-app-block-any-call-not-in-contacts
 	url = https://github.com/allanbatista/android-app-block-any-call-not-in-contacts.git
 	branch = master
+[submodule "website"]
+	path = website
+	url = https://github.com/allanbatista/apps-website.git
+	branch = main

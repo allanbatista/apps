@@ -1,7 +1,0 @@
-.godot/
-builds/
-*.apk
-*.aab
-*.keystore
-*.import
-android/

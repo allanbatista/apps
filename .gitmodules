@@ -14,3 +14,7 @@
 	path = website
 	url = https://github.com/allanbatista/apps-website.git
 	branch = main
+[submodule "apps/super-worms"]
+	path = apps/super-worms
+	url = https://github.com/allanbatista/super-worms.git
+	branch = main

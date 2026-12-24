@@ -14,3 +14,7 @@
 	path = website
 	url = https://github.com/allanbatista/apps-website.git
 	branch = main
+[submodule "apps/corre-pudim"]
+	path = apps/corre-pudim
+	url = https://github.com/allanbatista/corre-pudim.git
+	branch = feature/corre-pudim

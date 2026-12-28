@@ -14,3 +14,7 @@
 	path = website
 	url = https://github.com/allanbatista/apps-website.git
 	branch = main
+[submodule "apps/lista-da-ale"]
+	path = apps/lista-da-ale
+	url = git@github.com:allanbatista/lista-da-ale.git
+	branch = develop
